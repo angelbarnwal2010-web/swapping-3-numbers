@@ -1,0 +1,15 @@
+# Swap three numbers
+
+# Take input from the user
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+# Show numbers before swapping
+print("Before swapping: a =", a, ", b =", b, ", c =", c)
+
+# Swap numbers
+a, b, c = b, c, a  # a goes to b, b goes to c, c goes to a
+
+# Show numbers after swapping
+print("After swapping: a =", a, ", b =", b, ", c =", c)
